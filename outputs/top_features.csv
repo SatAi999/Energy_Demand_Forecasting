@@ -1,0 +1,16 @@
+feature,mean_shap_value
+demand_lag_1,3098.079
+rolling_mean_6,621.7682
+rolling_max_6,434.50104
+rolling_min_6,155.83664
+demand_lag_12,25.74868
+demand_lag_3,24.080471
+demand_lag_6,22.532558
+hour_cos,20.41724
+rolling_min_12,11.362087
+rolling_mean_12,11.186202
+rolling_max_12,10.352999
+rolling_min_36,8.543469
+hour,8.424894
+demand_lag_24,8.317714
+Temperature,7.8081245
